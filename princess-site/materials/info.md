@@ -94,7 +94,7 @@ The phone showed most of these in Google's English translation. Only Ivy wrote h
 
 ## Facebook photos (seen in the user's screenshots of the Photos tab, 2026-12-05)
 
-The screenshots are only ~400 px per tile, too small to use. They show what to download in full size:
+The tiles were cut out of the user's screenshots into `photos/fb-*.jpg` (see the table below). Most are only ~400 px; the three big tiles are ~810 px wide.
 
 - **Custom celebration cakes, which they clearly make to order.** The cakes carry names and inscriptions, are shot professionally, and often have a dark marble and gold styling:
   - „ЧРД Ани 70г“: chocolate cake with roll-wafer decorations, roses and champagne
@@ -129,6 +129,36 @@ Best candidates for the big spots:
 - **"Garden & view" section:** `terrace-view-01`, `drinks-02`, `cake-slice-07`
 - **Photo backgrounds (blurred):** `vitrine-02`, `interior-04`, `vitrine-05`
 
+### Facebook photos (`photos/fb-*.jpg`, cut from screenshots)
+
+| File | Size | What |
+|---|---|---|
+| `fb-custom-01-ani-70` | 814×815 | „ЧРД Ани 70г“ chocolate cake, roses and champagne (pro shot) |
+| `fb-custom-02-yubilei-50` | 810×1213 | „Честит юбилей Тошо“ black and gold 2-tier cake, 50 topper |
+| `fb-custom-03-tanya-60` | 399×404 | „Таня“ red and gold 2-tier cake (top of the topper is cut off) |
+| `fb-custom-04-zlatna-svatba` | 402×400 | „Честита златна сватба“ |
+| `fb-custom-05-ribar` | 402×400 | fisherman cake „И ловец съм и рибар съм“ |
+| `fb-custom-06-pogacha-liya` | 401×398 | „Погачата на Лия“ baby cake with teddy bear |
+| `fb-cake-01…03-pistachio-*` | ~400 | pistachio-raspberry mousse cake with rose petals (2 side views, 1 top view) |
+| `fb-cake-04/05-fruit-*` | ~400 | fruit cake (bananas, kiwi, oranges, berries), top and side |
+| `fb-cake-06-blueberry-40` | ~400 | chocolate-blueberry cheesecake „40 Вили“ |
+| `fb-cake-07-coconut` | ~400 | white coconut cake with red crumbs |
+| `fb-cake-08-biscoff` | ~400 | Biscoff cake |
+| `fb-cake-09-chocolate` | 403×317 | chocolate cake with chocolate balls |
+| `fb-party-01-table` | 810×1212 | party: long tables, pink dessert stands |
+| `fb-party-02-balloons` | ~400 | pink and lilac balloon arch with a cake |
+| `fb-party-03-dessert-stand` | ~400 | dessert stand: meringues, tartlets, cannoli |
+| `fb-brand-princess-jar` | ~400 | painted „Сладкарница Princess“ jar with business cards |
+| `fb-detail-sugar-free-icecream` | ~400 | chalkboard „Сладолед без захар 2.20 €/100 г“ |
+| `fb-detail-slice-cappuccino` | ~400 | cake slice and cappuccino (pro shot) |
+| `fb-detail-interior-tables` | ~400 | long tables and the shelf wall (pro shot) |
+| `fb-detail-bar-shelf` | ~400 | bar shelf with the cupcake ornament and coffee |
+| `fb-info-holiday-hours` | ~400 | holiday hours notice (reference only, not for the site) |
+
+**Size limits:** the ~400 px tiles work as gallery thumbnails (about 200 px on screen on a retina phone, or 400 px on an ordinary screen) but go blurry if shown bigger. Only `custom-01`, `custom-02` and `party-01` can be shown medium-large. If the owner agrees to a site, ask for the originals.
+
+The cakes carry customers' first names (Ани, Таня, Тошо, Вили, Лия). The shop published them itself, but for the demo prefer the cakes whose names are least prominent, or keep them small.
+
 ### Quality notes
 
 - `vitrine-06`, `vitrine-07`, `interior-06` and `exterior-01` are cut from phone screenshots and are only 498×376. Use them small or not at all.
@@ -140,7 +170,7 @@ Best candidates for the big spots:
 ## To get (needs the user's phone or a logged-in browser)
 
 1. ~~Google review quotes~~ (received: 5 good + 1 bad). Still useful: the **Bulgarian originals** of Валентин, Анна, Петя and Станимира ("See original" on each), and 2–3 more if any mention cakes for birthdays or orders.
-2. **Facebook photos in full size:** the user saves them from the Facebook app (open a photo → ⋯ → Save) and uploads them. A list of which ones is above.
+2. ~~Facebook photos~~ (cut from screenshots, ~400 px). The originals would come from the owner if they say yes.
 3. **Full weekly hours** (Google Maps → hours).
 4. ~~Cakes to order~~ (yes: the Facebook photos show named custom cakes and parties).
 5. Nice to have: a photo of the **menu booklet** (real product names and prices).
