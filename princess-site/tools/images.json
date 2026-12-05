@@ -1,0 +1,599 @@
+{
+ "gallery": [
+  {
+   "id": "fb-custom-02-yubilei-50",
+   "cat": "custom",
+   "tw": [
+    400,
+    720,
+    810
+   ],
+   "fw": 810,
+   "fh": 1213
+  },
+  {
+   "id": "fb-custom-01-ani-70",
+   "cat": "custom",
+   "tw": [
+    400,
+    652
+   ],
+   "fw": 814,
+   "fh": 815
+  },
+  {
+   "id": "fb-custom-05-ribar",
+   "cat": "custom",
+   "tw": [
+    400
+   ],
+   "fw": 402,
+   "fh": 400
+  },
+  {
+   "id": "fb-custom-03-tanya-60",
+   "cat": "custom",
+   "tw": [
+    400
+   ],
+   "fw": 399,
+   "fh": 404
+  },
+  {
+   "id": "fb-custom-06-pogacha-liya",
+   "cat": "custom",
+   "tw": [
+    400
+   ],
+   "fw": 401,
+   "fh": 398
+  },
+  {
+   "id": "fb-custom-04-zlatna-svatba",
+   "cat": "custom",
+   "tw": [
+    400
+   ],
+   "fw": 402,
+   "fh": 400
+  },
+  {
+   "id": "fb-cake-01-pistachio-side",
+   "cat": "cakes",
+   "tw": [
+    400
+   ],
+   "fw": 402,
+   "fh": 400
+  },
+  {
+   "id": "fb-cake-04-fruit-top",
+   "cat": "cakes",
+   "tw": [
+    400
+   ],
+   "fw": 404,
+   "fh": 399
+  },
+  {
+   "id": "fb-cake-06-blueberry-40",
+   "cat": "cakes",
+   "tw": [
+    400
+   ],
+   "fw": 402,
+   "fh": 400
+  },
+  {
+   "id": "fb-cake-08-biscoff",
+   "cat": "cakes",
+   "tw": [
+    400
+   ],
+   "fw": 401,
+   "fh": 401
+  },
+  {
+   "id": "fb-cake-07-coconut",
+   "cat": "cakes",
+   "tw": [
+    400
+   ],
+   "fw": 403,
+   "fh": 400
+  },
+  {
+   "id": "fb-cake-05-fruit-side",
+   "cat": "cakes",
+   "tw": [
+    400
+   ],
+   "fw": 401,
+   "fh": 399
+  },
+  {
+   "id": "fb-cake-03-pistachio-top",
+   "cat": "cakes",
+   "tw": [
+    400
+   ],
+   "fw": 401,
+   "fh": 400
+  },
+  {
+   "id": "fb-cake-09-chocolate",
+   "cat": "cakes",
+   "tw": [
+    400
+   ],
+   "fw": 403,
+   "fh": 317
+  },
+  {
+   "id": "fb-cake-02-pistachio-side",
+   "cat": "cakes",
+   "tw": [
+    400
+   ],
+   "fw": 403,
+   "fh": 400
+  },
+  {
+   "id": "cake-slice-01",
+   "cat": "slices",
+   "tw": [
+    400,
+    720,
+    864
+   ],
+   "fw": 1440,
+   "fh": 1080
+  },
+  {
+   "id": "cake-slice-03",
+   "cat": "slices",
+   "tw": [
+    400,
+    608
+   ],
+   "fw": 608,
+   "fh": 1080
+  },
+  {
+   "id": "cake-slice-06",
+   "cat": "slices",
+   "tw": [
+    400,
+    720,
+    864
+   ],
+   "fw": 1080,
+   "fh": 1080
+  },
+  {
+   "id": "cake-slice-07",
+   "cat": "slices",
+   "tw": [
+    400,
+    720,
+    809
+   ],
+   "fw": 809,
+   "fh": 1080
+  },
+  {
+   "id": "cake-slice-02",
+   "cat": "slices",
+   "tw": [
+    400,
+    720,
+    810
+   ],
+   "fw": 810,
+   "fh": 1080
+  },
+  {
+   "id": "cake-slice-04",
+   "cat": "slices",
+   "tw": [
+    400,
+    720,
+    810
+   ],
+   "fw": 810,
+   "fh": 1080
+  },
+  {
+   "id": "cake-slice-05",
+   "cat": "slices",
+   "tw": [
+    400,
+    720,
+    810
+   ],
+   "fw": 810,
+   "fh": 1080
+  },
+  {
+   "id": "cake-slice-09",
+   "cat": "slices",
+   "tw": [
+    400,
+    720,
+    864
+   ],
+   "fw": 1440,
+   "fh": 1080
+  },
+  {
+   "id": "cake-slice-10",
+   "cat": "slices",
+   "tw": [
+    400,
+    720,
+    810
+   ],
+   "fw": 810,
+   "fh": 1080
+  },
+  {
+   "id": "fb-detail-slice-cappuccino",
+   "cat": "slices",
+   "tw": [
+    400
+   ],
+   "fw": 402,
+   "fh": 378
+  },
+  {
+   "id": "vitrine-01",
+   "cat": "vitrine",
+   "tw": [
+    400,
+    720,
+    864
+   ],
+   "fw": 1440,
+   "fh": 1080
+  },
+  {
+   "id": "vitrine-02",
+   "cat": "vitrine",
+   "tw": [
+    400,
+    720,
+    864
+   ],
+   "fw": 1440,
+   "fh": 1080
+  },
+  {
+   "id": "vitrine-04",
+   "cat": "vitrine",
+   "tw": [
+    400,
+    720,
+    864
+   ],
+   "fw": 1440,
+   "fh": 1080
+  },
+  {
+   "id": "vitrine-03",
+   "cat": "vitrine",
+   "tw": [
+    400,
+    720,
+    810
+   ],
+   "fw": 810,
+   "fh": 1080
+  },
+  {
+   "id": "savoury-01",
+   "cat": "vitrine",
+   "tw": [
+    400,
+    720,
+    864
+   ],
+   "fw": 1440,
+   "fh": 1080
+  },
+  {
+   "id": "drinks-01",
+   "cat": "vitrine",
+   "tw": [
+    400,
+    720,
+    810
+   ],
+   "fw": 810,
+   "fh": 1080
+  },
+  {
+   "id": "fb-detail-sugar-free-icecream",
+   "cat": "vitrine",
+   "tw": [
+    400
+   ],
+   "fw": 402,
+   "fh": 378
+  },
+  {
+   "id": "drinks-03",
+   "cat": "vitrine",
+   "tw": [
+    400,
+    608
+   ],
+   "fw": 608,
+   "fh": 1080
+  },
+  {
+   "id": "fb-party-01-table",
+   "cat": "party",
+   "tw": [
+    400,
+    720,
+    810
+   ],
+   "fw": 810,
+   "fh": 1212
+  },
+  {
+   "id": "fb-party-02-balloons",
+   "cat": "party",
+   "tw": [
+    400
+   ],
+   "fw": 402,
+   "fh": 398
+  },
+  {
+   "id": "fb-party-03-dessert-stand",
+   "cat": "party",
+   "tw": [
+    400
+   ],
+   "fw": 402,
+   "fh": 400
+  },
+  {
+   "id": "terrace-view-01",
+   "cat": "place",
+   "tw": [
+    400,
+    720,
+    810
+   ],
+   "fw": 810,
+   "fh": 1080
+  },
+  {
+   "id": "interior-04",
+   "cat": "place",
+   "tw": [
+    400,
+    720,
+    864
+   ],
+   "fw": 1440,
+   "fh": 1080
+  },
+  {
+   "id": "fb-detail-interior-tables",
+   "cat": "place",
+   "tw": [
+    400
+   ],
+   "fw": 404,
+   "fh": 400
+  },
+  {
+   "id": "drinks-02",
+   "cat": "place",
+   "tw": [
+    400,
+    720,
+    810
+   ],
+   "fw": 810,
+   "fh": 1080
+  },
+  {
+   "id": "interior-01",
+   "cat": "place",
+   "tw": [
+    400,
+    720,
+    810
+   ],
+   "fw": 810,
+   "fh": 1080
+  },
+  {
+   "id": "interior-02",
+   "cat": "place",
+   "tw": [
+    400,
+    720,
+    810
+   ],
+   "fw": 810,
+   "fh": 1080
+  },
+  {
+   "id": "interior-03",
+   "cat": "place",
+   "tw": [
+    400,
+    720,
+    810
+   ],
+   "fw": 810,
+   "fh": 1080
+  },
+  {
+   "id": "fb-detail-bar-shelf",
+   "cat": "place",
+   "tw": [
+    400
+   ],
+   "fw": 402,
+   "fh": 400
+  },
+  {
+   "id": "vitrine-05",
+   "cat": "place",
+   "tw": [
+    400,
+    720,
+    864
+   ],
+   "fw": 1440,
+   "fh": 1080
+  },
+  {
+   "id": "fb-brand-princess-jar",
+   "cat": "place",
+   "tw": [
+    400
+   ],
+   "fw": 404,
+   "fh": 378
+  }
+ ],
+ "hero": [
+  {
+   "id": "fb-custom-01-ani-70",
+   "w": [
+    560,
+    652
+   ]
+  },
+  {
+   "id": "vitrine-01",
+   "w": [
+    560,
+    800,
+    864
+   ]
+  },
+  {
+   "id": "cake-slice-06",
+   "w": [
+    560,
+    800,
+    864
+   ]
+  }
+ ],
+ "singles": {
+  "tile-vitrine": {
+   "w": [
+    640,
+    1000,
+    1400
+   ],
+   "ratio": 1.5
+  },
+  "tile-slices": {
+   "w": [
+    480,
+    608
+   ],
+   "ratio": 1.3333
+  },
+  "tile-cakes": {
+   "w": [
+    400
+   ],
+   "ratio": 1.3311
+  },
+  "tile-custom": {
+   "w": [
+    400
+   ],
+   "ratio": 1.3322
+  },
+  "tile-drinks": {
+   "w": [
+    480,
+    800
+   ],
+   "ratio": 1.3322
+  },
+  "tile-savoury": {
+   "w": [
+    480,
+    800,
+    1440
+   ],
+   "ratio": 1.3333
+  },
+  "custom-big": {
+   "w": [
+    600,
+    810
+   ],
+   "ratio": 0.8004
+  },
+  "party-big": {
+   "w": [
+    600,
+    810
+   ],
+   "ratio": 0.75
+  },
+  "party-small-1": {
+   "w": [
+    400
+   ],
+   "ratio": 1.0
+  },
+  "party-small-2": {
+   "w": [
+    400
+   ],
+   "ratio": 1.0
+  },
+  "place-terrace": {
+   "w": [
+    600,
+    810
+   ],
+   "ratio": 0.8004
+  },
+  "place-hall": {
+   "w": [
+    600,
+    1000,
+    1440
+   ],
+   "ratio": 1.3333
+  },
+  "place-view": {
+   "w": [
+    400,
+    720,
+    809
+   ],
+   "ratio": 1.0
+  },
+  "visit": {
+   "w": [
+    600,
+    1000,
+    1440
+   ],
+   "ratio": 1.3333
+  }
+ },
+ "strip": [
+  "fb-custom-03-tanya-60",
+  "fb-custom-04-zlatna-svatba",
+  "fb-custom-05-ribar",
+  "fb-cake-06-blueberry-40"
+ ]
+}
