@@ -92,6 +92,24 @@ The phone showed most of these in Google's English translation. Only Ivy wrote h
 - A sign says "Сладкарницата е със СЕРВИТЬОР" (table service)
 - **Unknown:** whether they take custom cake orders, how far ahead, and prices. There is no menu or price list online. A Google 360° photo from 01.2024 shows chalkboard price tags (e.g. „Пай 5.80“), but those are old and in leva.
 
+## Facebook photos (seen in the user's screenshots of the Photos tab, 2026-12-05)
+
+The screenshots are only ~400 px per tile, too small to use. They show what to download in full size:
+
+- **Custom celebration cakes, which they clearly make to order.** The cakes carry names and inscriptions, are shot professionally, and often have a dark marble and gold styling:
+  - „ЧРД Ани 70г“: chocolate cake with roll-wafer decorations, roses and champagne
+  - „Честита златна сватба“: chocolate cake with gold dots
+  - „Таня“: red and gold two-tier cake with a 60 topper
+  - „Честит юбилей Тошо“: black and gold two-tier cake with spheres and a 50 topper
+  - Fisherman cake: „И ловец съм и рибар съм“, a painted fisherman with an isomalt fish splash
+  - „Погачата на Лия“: pink baby cake with a teddy bear and a balloon. This is a погача / прощъпулник cake.
+- **Whole cakes, professional shots:** pistachio-raspberry mousse cake with rose petals (a series of 6–7), a fruit cake with bananas, kiwi, oranges and berries, a chocolate-blueberry cheesecake „40 Вили“, a white coconut cake with red crumbs, a Biscoff cake, a chocolate cake with chocolate balls
+- **Parties hosted in the shop:** a baby/girl party with long tables, a pink and lilac balloon arch, dessert stands with meringues, tartlets and cannoli, and branded cookies. So they **host celebrations and do dessert tables**.
+- **Brand:** a painted jar labelled „Сладкарница Princess“ with a crown, holding business cards (phone 0899045001; the card lists occasions such as birthdays and погачи). There is no other logo.
+- **Sugar-free ice cream:** chalkboard „Сладолед без захар 2.20 €/100 г (4.30 лв)“
+- **Holiday hours notice:** closed 24.12; 25.12 open 11:00–17:00; 31.12 open 11:00–17:00; closed 01.01. Year not shown, probably 2025 or 2026.
+- **Interior (professional):** a shelf wall with plants and cups, long tables, a cappuccino and a cake slice, the bar with glasses and the coffee display, a fridge of drinks
+
 ## Photos (`photos/`)
 
 29 JPEGs, the 30 oink/Google photos minus one Facebook screenshot. Most are customer uploads, up to 1440×1080.
@@ -122,7 +140,7 @@ Best candidates for the big spots:
 ## To get (needs the user's phone or a logged-in browser)
 
 1. ~~Google review quotes~~ (received: 5 good + 1 bad). Still useful: the **Bulgarian originals** of Валентин, Анна, Петя and Станимира ("See original" on each), and 2–3 more if any mention cakes for birthdays or orders.
-2. **Facebook photos:** whole cakes, celebration cakes, a logo if any. Facebook requires a login, which this environment doesn't have.
+2. **Facebook photos in full size:** the user saves them from the Facebook app (open a photo → ⋯ → Save) and uploads them. A list of which ones is above.
 3. **Full weekly hours** (Google Maps → hours).
-4. Whether they make **cakes to order**. Facebook posts or a question in the email would answer it.
+4. ~~Cakes to order~~ (yes: the Facebook photos show named custom cakes and parties).
 5. Nice to have: a photo of the **menu booklet** (real product names and prices).
