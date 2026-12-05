@@ -2,7 +2,7 @@
 
 Run from surpriz-site/:  python3 tools/build_html.py
 """
-import json, html
+import json, html, os
 
 m = json.load(open('tools/images.json'))
 cap = json.load(open('tools/captions.json'))
@@ -18,10 +18,13 @@ HERO_CAPTIONS = {
 hero = []
 for n, f in enumerate(m['hero']):
     c = html.escape(HERO_CAPTIONS[f])
+    # only list sizes that were actually made (a small source photo has no 1280 version)
+    srcset = ', '.join(f'img/hero-{f}-{w}.webp {w}w' for w in (560, 900, 1280)
+                       if os.path.exists(f'img/hero-{f}-{w}.webp'))
     hero.append(
         f'<img class="slide{" is-active" if n == 0 else ""}" '
         f'src="img/hero-{f}-900.webp" '
-        f'srcset="img/hero-{f}-560.webp 560w, img/hero-{f}-900.webp 900w, img/hero-{f}-1280.webp 1280w" '
+        f'srcset="{srcset}" '
         f'sizes="(min-width: 900px) 44vw, 92vw" width="900" height="1125" '
         f'alt="{c}" data-caption="{c}" '
         f'{"fetchpriority=\"high\"" if n == 0 else "loading=\"lazy\""} decoding="async">'
