@@ -44,7 +44,41 @@ These are themes from oink.bg's summary of recent Google reviews. It is a summar
 - Liked by both kids and adults
 - The one minus: access with a pram can be difficult
 
-**Still missing:** real Google review quotes with first names, like the Surpriz site had. The Google view available here hides reviews. See "To get" below.
+## Google reviews (screenshots from the user's phone, 2026-12-05)
+
+The phone showed most of these in Google's English translation. Only Ivy wrote hers in English. **For the site, use the Bulgarian originals** ("See original" on each review). The English below is Google's translation, not the reviewer's words. Show first names only.
+
+1. **Ivy**: ★★★★★, Local Guide. Written in English, edited ~2025. Food 5 · Service 5 · Atmosphere 5.
+   > It is the perfect quiet coffee cake shop that you need! The atmosphere is very chill. The cakes are of an amazing quality and very fresh. The service is on point! Plus in this heat, the AC is amazing! And if you are a non-smoker there is a very good area with no smoke.
+   > *Return visit a year later:* very good for working. There are sockets everywhere and the atmosphere is quiet enough for focusing when working or studying.
+
+2. **Валентин**: ★★★★★, Local Guide. ~2024. Dine in · BGN 1–10 · Food 5 · Service 5 · Atmosphere 5. *(translated from Bulgarian)*
+   > This is the first time I've visited a pastry shop where I liked everything. The atmosphere is quiet and peaceful, the desserts I ordered went perfectly with everything, the girl who served us (Deni) was smiling the whole time and answered all our questions. I recommend it if you are also looking for a pastry shop to eat something sweet.
+
+3. **Анна**: ★★★★★. ~2023. *(translated from Bulgarian)*
+   > Wonderful service, the staff is very bright and friendly. Nice atmosphere, there is also a smoking area with a view of Vitosha. The menu has a large selection and the prices are normal. I recommend it to everyone!
+
+4. **Петя**: ★★★★★. ~2023. *(translated from Bulgarian)*
+   > Incredibly delicious cakes! The interior is sunny and very pleasant! The service is very good, they are always kind and polite! I recommend! The best pastry shop in Ovcha Kupel. The price corresponds to the quality.
+
+5. **Станимира**: ★★★★★, Local Guide. ~2024. Dine in · Brunch · BGN 10–20 · Food 5 · Service 5 · Atmosphere 5. *(translated from Bulgarian)*
+   > A nice place for young and old. Delicious and fresh sweets, cakes and pretzels. I recommend.
+
+**Negative review, for context only. Do not use it on the site.**
+- **George**: ★☆☆☆☆, ~2024. Dinner · BGN 1–10 · Food 1 · Service 5 · Atmosphere 5. He reports ice crystals in all 4 ice-cream flavours and a ~30 mm piece of plastic in one. He also says two cakes were hard or stale; staff told him the cakes were "at least a day old". This is the only bad review seen so far, and even he gave service and atmosphere 5/5. **Do not promise "baked today" on the site.**
+
+### New facts from the reviews and their photos
+
+- **Two areas:** a **non-smoking indoor area** with air conditioning, and a **glass-enclosed smoking terrace with the view of Vitosha**. The "garden with the Vitosha view" in the oink summary is that smoking terrace. Word it carefully on the site, e.g. „остъклена тераса с гледка към Витоша (зона за пушачи)“.
+- **Good for working or studying:** sockets everywhere, quiet.
+- **Ice cream:** at least 4 flavours (probably seasonal).
+- **"Pretzels"** in Stanimira's translated review are probably гевреци or солени, to check against the original.
+- **Groups:** Stanimira's photo shows a large group of about 15 people at a long table. That makes them a fit for small celebrations and gatherings. Don't use that photo: it shows private people.
+- **„ТОРТИ“** is painted on the front window, so whole cakes are a core product.
+- **Promo card on the tables:** „Качете ваша снимка при нас … 15% отстъпка от цялата сметка“ (post a photo from here and get 15% off the bill; exact terms unclear).
+- **Menu booklet** on the tables („Фреш и други напитки…“). A photo of the menu would give real product names and prices.
+- **Price level** as Google reviewers tag it: 1–10 лв and 10–20 лв per person.
+- A staff member is named **Deni** (from Валентин's review).
 
 ## Products & services (from the photos and listings)
 
@@ -87,7 +121,8 @@ Best candidates for the big spots:
 
 ## To get (needs the user's phone or a logged-in browser)
 
-1. **6–8 Google review quotes with first names.** Open the shop on Google Maps → Отзиви, and copy or screenshot a few.
+1. ~~Google review quotes~~ (received: 5 good + 1 bad). Still useful: the **Bulgarian originals** of Валентин, Анна, Петя and Станимира ("See original" on each), and 2–3 more if any mention cakes for birthdays or orders.
 2. **Facebook photos:** whole cakes, celebration cakes, a logo if any. Facebook requires a login, which this environment doesn't have.
 3. **Full weekly hours** (Google Maps → hours).
 4. Whether they make **cakes to order**. Facebook posts or a question in the email would answer it.
+5. Nice to have: a photo of the **menu booklet** (real product names and prices).
