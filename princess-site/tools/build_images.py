@@ -37,18 +37,18 @@ GALLERY = [
     ('fb-brand-princess-jar', 'place', .5),
 ]
 
-# Hero slides, 4:5 crops: (file, centre x, centre y)
-HERO = [('cake-slice-01', .38, .5), ('fb-custom-02-yubilei-50', .5, .55), ('vitrine-01', .55, .5),
-        ('fb-custom-01-ani-70', .5, .55)]
+# Hero slides, 4:5 crops: (file, centre x, centre y). The sharpest, most festive photo opens.
+HERO = [('fb-custom-01-ani-70', .5, .5), ('vitrine-01', .42, .5), ('cake-slice-06', .6, .5)]
 
 # Single images: name -> (file, ratio w/h or None for a box crop, centre or box, widths)
 SINGLES = {
-    'tile-slices':   ('cake-slice-03', 1.0, (.5, .45), (400, 720)),
-    'tile-cakes':    ('fb-cake-01-pistachio-side', 1.0, (.5, .5), (400,)),
-    'tile-custom':   ('fb-custom-02-yubilei-50', 1.0, (.5, .45), (400, 720)),
-    'tile-sweets':   ('vitrine-01', 1.0, (.42, .62), (400, 720)),
-    'tile-drinks':   ('drinks-01', 1.0, (.5, .58), (400, 720)),
-    'tile-savoury':  ('savoury-01', 1.0, (.5, .5), (400, 720)),
+    # bento tiles in "Витрината": one big landscape tile and five small ones
+    'tile-vitrine':  ('vitrine-02', 3 / 2, (.5, .5), (640, 1000, 1400)),
+    'tile-slices':   ('cake-slice-03', 4 / 3, (.5, .5), (480, 800)),
+    'tile-cakes':    ('fb-cake-01-pistachio-side', 4 / 3, (.5, .5), (400,)),
+    'tile-custom':   ('fb-custom-06-pogacha-liya', 4 / 3, (.5, .38), (400,)),
+    'tile-drinks':   ('drinks-01', 4 / 3, (.5, .55), (480, 800)),
+    'tile-savoury':  ('savoury-01', 4 / 3, (.5, .5), (480, 800)),
     'custom-big':    ('fb-custom-02-yubilei-50', 4 / 5, (.5, .55), (600, 810)),
     'party-big':     ('fb-party-01-table', 3 / 4, (.5, .55), (600, 810)),
     'party-small-1': ('fb-party-02-balloons', 1.0, (.5, .5), (400,)),
@@ -56,9 +56,9 @@ SINGLES = {
     'place-terrace': ('terrace-view-01', 4 / 5, (.5, .55), (600, 810)),
     'place-hall':    ('interior-04', 4 / 3, (.5, .5), (600, 1000)),
     'place-view':    ('cake-slice-07', 1.0, (.5, .4), (400, 720)),
-    'visit':         ('vitrine-02', 3 / 2, (.5, .5), (600, 1100)),
+    'visit':         ('vitrine-04', 4 / 3, (.55, .55), (600, 1000)),
 }
-CUSTOM_STRIP = ['fb-custom-01-ani-70', 'fb-custom-05-ribar', 'fb-custom-06-pogacha-liya', 'fb-custom-04-zlatna-svatba']
+CUSTOM_STRIP = ['fb-custom-03-tanya-60', 'fb-custom-04-zlatna-svatba', 'fb-custom-05-ribar', 'fb-cake-06-blueberry-40']
 
 def load(f):
     return ImageOps.exif_transpose(Image.open(f'{SRC}/{f}.jpg')).convert('RGB')
@@ -81,7 +81,7 @@ def save(im, name, widths, quality=80, min_first=True):
         r.save(f'{OUT}/{name}-{w}.webp', 'WEBP', quality=quality, method=6)
         made.append(w)
     # source sits between two sizes: also keep it at its own width so nothing is wasted
-    if made and im.width >= 520 and max(made) < im.width * .85:
+    if made and im.width >= 520 and max(made) < im.width * .94:
         im.save(f'{OUT}/{name}-{im.width}.webp', 'WEBP', quality=quality, method=6)
         made.append(im.width)
     return made

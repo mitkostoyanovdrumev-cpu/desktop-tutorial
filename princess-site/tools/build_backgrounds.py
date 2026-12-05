@@ -7,8 +7,8 @@ from PIL import Image, ImageFilter, ImageOps
 
 # output name: (photo in materials/photos/, crop box as fractions l, t, r, b)
 BACKGROUNDS = {
-    'bg-hero': ('vitrine-02', (0, .15, 1, 1)),               # warm-lit display case
-    'bg-custom': ('fb-custom-01-ani-70', (0, 0, 1, 1)),      # their dark marble & gold cake shot
+    'bg-hero': ('fb-custom-01-ani-70', (0, 0, 1, 1)),        # gold lights behind the birthday cake
+    'bg-custom': ('fb-custom-02-yubilei-50', (0, .3, 1, 1)), # the black and gold jubilee cake
     'bg-reviews': ('terrace-view-01', (0, 0, 1, .75)),       # sunny glass terrace
 }
 
