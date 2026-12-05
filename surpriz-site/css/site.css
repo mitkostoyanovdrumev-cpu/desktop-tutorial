@@ -140,7 +140,11 @@ html:not(.js) .hero__controls { display: none; }
 .section--alt { background: var(--cream-2); }
 .scallop::before { /* piped icing edge */
   content: ""; position: absolute; left: 0; right: 0; top: -13px; height: 14px;
-  background: radial-gradient(circle at 50% 100%, var(--cream-2) 13px, transparent 13.5px) 0 0 / 28px 14px repeat-x;
+  background: radial-gradient(circle at 50% 100%, var(--scallop, var(--cream-2)) 13px, transparent 13.5px) 0 0 / 28px 14px repeat-x;
+}
+.scallop-bottom::after { /* the same icing edge, rising from the bottom in the next section's cream */
+  content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 14px; pointer-events: none;
+  background: radial-gradient(circle at 50% 100%, var(--cream) 13px, transparent 13.5px) 0 0 / 28px 14px repeat-x;
 }
 .section-head { margin-bottom: clamp(36px, 5vw, 60px); max-width: 720px; }
 .section-head--split { display: grid; grid-template-columns: 1fr minmax(0, 420px); gap: var(--s-5) var(--s-8); align-items: end; max-width: none; }
@@ -247,6 +251,37 @@ html:not(.js) .filters, html:not(.js) .gallery__more { display: none; }
 .quote__by { margin-top: var(--s-3); font-weight: 600; font-size: var(--t-small); }
 .reviews__more { margin-top: var(--s-5); }
 .reviews__more a { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; }
+
+/* ---------- photo sections ----------
+   A blurred photo of their own cakes behind the hero, craft and reviews.
+   The colour tokens are swapped inside, so text and lines turn light. */
+.photo-bg {
+  --tint: #2E1B3B;
+  --ink: #FBF8F3; --ink-muted: #E4DAE8; --plum: #E3D0EE;
+  --lilac-mid: rgba(255, 255, 255, .4); --line: rgba(255, 255, 255, .22);
+  --scallop: var(--tint); --focus: #fff;
+  position: relative; color: var(--ink);
+  background:
+    linear-gradient(var(--tint), transparent 120px, transparent calc(100% - 120px), var(--tint)),
+    linear-gradient(rgba(46, 27, 59, .68), rgba(46, 27, 59, .68)),
+    var(--photo) center / cover no-repeat var(--tint);
+}
+.hero.photo-bg { --photo: url("../img/bg-hero.webp"); padding: clamp(36px, 5vw, 72px) 0 clamp(48px, 5vw, 80px); }
+.craft.photo-bg { --photo: url("../img/bg-craft.webp"); }
+#otzivi.photo-bg { --photo: url("../img/bg-reviews.webp"); }
+
+.photo-bg .btn--primary { background: var(--cream); color: var(--plum-deep); }
+.photo-bg .btn--primary:hover { background: #fff; }
+.photo-bg .btn--secondary { border-color: rgba(255, 255, 255, .55); color: #fff; }
+.photo-bg .btn--secondary:hover { background: rgba(255, 255, 255, .1); border-color: #fff; }
+.photo-bg .icon-btn { background: transparent; border-color: rgba(255, 255, 255, .45); color: #fff; }
+.photo-bg .icon-btn:hover { border-color: #fff; color: #fff; }
+.photo-bg .seal { --lilac-mid: #C9B8D2; }
+.photo-bg .craft__small { border-color: var(--cream); }
+.photo-bg .quote { /* review cards stay light, so put the normal colours back */
+  --ink: #2B2229; --ink-muted: #6B5E66; --plum: #5A3870; --line: #E6DDD3; --focus: #5A3870;
+  color: var(--ink); border-color: transparent;
+}
 
 /* ---------- visit ---------- */
 .visit { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(36px, 6vw, 96px); align-items: center; }

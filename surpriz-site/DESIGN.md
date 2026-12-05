@@ -40,6 +40,22 @@ badges, parallax, confetti.
 
 No dark mode: a cake shop's photos are shot on light backgrounds and read best on cream.
 
+### Photo sections
+Three sections sit on a blurred photo of the studio's own cakes: the hero (sugar
+flowers), the craft section (a tray of purple cupcakes) and the reviews (purple
+sugar flowers). They are the dark beats of the page; everything between them stays
+cream, so the page goes light, dark, light as you scroll.
+
+- Images: `img/bg-*.webp`, made by `tools/build_backgrounds.py` with the blur baked in
+  (6–16 KB each). Crops keep only cake, because blurred grey walls look dull.
+- Veil: `--tint` #2E1B3B at 68% over the photo, fading to solid `--tint` at the top
+  and bottom 120px so edges and scallops meet a flat colour.
+- Inside `.photo-bg` the tokens are swapped (`--ink` cream, `--ink-muted` #E4DAE8,
+  `--plum` #E3D0EE, white focus ring). The smallest text measures at least 4.5:1
+  against the brightest point of the photo under it. Review cards keep the light colours.
+- Edges: the hero and reviews end in cream scallops (`.scallop-bottom`); the reviews
+  start with a dark scallop rising into the order section.
+
 ## Typography
 
 - Display: **Cormorant Garamond** 500/600 + 500 italic (self-hosted, Cyrillic + Latin).

@@ -13,9 +13,9 @@ def data_uri(path):
 
 html = open('index.html', encoding='utf-8').read()
 
-# CSS: inline both files, turn font urls into data URIs
+# CSS: inline both files, turn font and background-image urls into data URIs
 css = open('css/tokens.css').read() + '\n' + open('css/site.css').read()
-css = re.sub(r'url\("\.\./(fonts/[^"]+)"\)', lambda m: f'url("{data_uri(m.group(1))}")', css)
+css = re.sub(r'url\("\.\./((?:fonts|img)/[^"]+)"\)', lambda m: f'url("{data_uri(m.group(1))}")', css)
 html = html.replace('<link rel="stylesheet" href="css/tokens.css">\n<link rel="stylesheet" href="css/site.css">',
                     f'<style>\n{css}\n</style>')
 # drop preloads (everything is inline now)
